@@ -5,8 +5,6 @@ Website thông tin và kiến thức sức khỏe cho Nhà Thuốc An Đức 6 (
 
 **Demo:** https://nha-thuoc-an-duc-6.pages.dev
 
-![Giao diện trang chủ](docs/screenshot-home.png)
-
 <!-- Thay docs/screenshot-home.png bằng ảnh chụp thật của trang chủ. Nên thêm ảnh sơ đồ giải phẫu và chế độ tối. -->
 
 ## Tính năng
